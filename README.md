@@ -2,6 +2,8 @@
 
 Data Engineer / BI Developer at NOC*NSF (Netherlands Olympic Committee), working primarily on a Fabric data framework and on business insights through PowerBI. Outside of work, I like to build personal tools and sharpen my full-stack skills — when I'm not training for a triathlon.
 
+More about me on http://www.jversteeg.com/
+
 ## What I work with
 
 - **Work:** SQL, Power BI, Microsoft Fabric
