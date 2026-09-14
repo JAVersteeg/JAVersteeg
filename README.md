@@ -6,18 +6,18 @@ More about me on http://www.jversteeg.com/
 
 ## What I work with
 
-- **Work:** SQL, Power BI, Microsoft Fabric
+- **Work:** SQL, Power BI, Microsoft Fabric, Copilot Studio
 - **Side projects:** Python, TypeScript, React
-- **Interests:** AI-powered products, sustainability, climate tech, plant-based health
+- **Interests:** AI-powered products, sports, sustainability, plant-based health
 
 ## Projects
 
 | Repo | Description | Tech |
 |------|-------------|------|
-| [under-a-rock](https://github.com/JAVersteeg/under-a-rock) | Personal news app — curated RSS feeds with keyword-based topic classification | TypeScript, React Native, Expo, Supabase |
-| [Deep-SAD-PyTorch](https://github.com/JAVersteeg/Deep-SAD-PyTorch) | PyTorch implementation of Deep SAD (semi-supervised anomaly detection) | Python, PyTorch |
-| [bTCP_project](https://github.com/JAVersteeg/bTCP_project) | Custom transport protocol implementation | Python |
-| [slots](https://github.com/JAVersteeg/slots) | Multi-armed bandit library | Python |
+| [Stride](https://jversteeg.com/Stride) | A training app for running coaches and their trainees |  TypeScript, React Native, Supabase |
+| [Game Night HQ](https://github.com/JAVersteeg/game-night-hq) | Score tracker for game nights. All kinds of statistics included. |  TypeScript, React Native, Supabase |
+| [under-a-rock](https://github.com/JAVersteeg/under-a-rock) | Personal news app with curated RSS feeds and keyword-based topic classification | TypeScript, React Native, Supabase |
+| [Road-cycling board game](https://jversteeg.com/flamme-rouge) | A hotseat web-version of a popular road cycling board game | TypeScript, React, Vite |
 
 ## Get in touch
 
