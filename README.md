@@ -14,7 +14,7 @@ More about me on http://www.jversteeg.com/
 
 | Repo | Description | Tech |
 |------|-------------|------|
-| [Stride](https://jversteeg.com/Stride) | A training app for running coaches and their trainees |  TypeScript, React Native, Supabase |
+| [Stride](https://jversteeg.com/stride) | A training app for running coaches and their trainees |  TypeScript, React Native, Supabase |
 | [Game Night HQ](https://github.com/JAVersteeg/game-night-hq) | Score tracker for game nights. All kinds of statistics included. |  TypeScript, React Native, Supabase |
 | [under-a-rock](https://github.com/JAVersteeg/under-a-rock) | Personal news app with curated RSS feeds and keyword-based topic classification | TypeScript, React Native, Supabase |
 | [Road-cycling board game](https://jversteeg.com/flamme-rouge) | A hotseat web-version of a popular road cycling board game | TypeScript, React, Vite |
